@@ -1,0 +1,35 @@
+{
+  "name": "playwright-persistent-browser",
+  "version": "1.0.0",
+  "description": "Playwright持久化浏览器上下文工具集",
+  "type": "module",
+  "main": "my-launcher.js",
+  "scripts": {
+    "start": "node run-task.js",
+    "test": "node test-task.js",
+    "template": "node task-template.js",
+    "install-browsers": "npx playwright install chromium",
+    "clean": "rimraf my-playwright-session",
+    "github-repos": "node github-skill.js repos",
+    "github-search": "node github-skill.js search",
+    "github-details": "node github-skill.js details",
+    "github-stars": "node github-skill.js stars",
+    "get-repos": "node get-repos.js",
+    "simple-repos": "node simple-get-repos.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.0"
+  },
+  "keywords": [
+    "playwright",
+    "browser",
+    "automation",
+    "persistent-context",
+    "web-scraping"
+  ],
+  "author": "Claude Assistant",
+  "license": "MIT"
+}
